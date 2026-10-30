@@ -11,40 +11,40 @@ When adding new information:
 
 ### Table
 
-| Game                     | Status | Build   | XeFu Ver | User            | SystemLink | Notes                                                                                     |
-| ------------------------ | ------ | ------- | -------- | --------------- | ---------- | ----------------------------------------------------------------------------------------- |
-| 007 Nightfire            | 🆗     | 1574493 | 7        | Echo            |            | Some audio crackling. No issues, 60fps.                                                   |
-| Arx Fatalis              | ⚠️     | c0618cb | 7        | Larry Scruff    |            | Low FPS. Text missing on menus and character creator.                                     |
-| Battlefield 2 MC         | ⚠️     | 969ebd7 | 7/21c    | Echo            |            | Rendering issue when using scope. Crackling audio.                                        |
-| Baldur's Gate DA         | ✅      | 39aea99 | 7        | Echo            |            | 60fps with MemExport off, no issues.                                                      |
-| Black                    | ✅      | c0618cb | 3        | Larry Scruff    |            | No issues.                                                                                |
-| Beyond Good and Evil     | 🆗     | 969ebd7 | cfg7     | Echo            |            | Needs MemExport off. 60fps, some vertex explosions.                                       |
-| Buffy The Vampire Slayer | ❌      | c0618cb | 3        | Larry Scruff    |            | Videos lag before main menu. Crashes before 1st level.                                    |
-| Burnout                  | ✅      | 969ebd7 | 7        | Echo            |            | Stable 60fps, no issues.                                                                  |
-| Burnout 3                | ✅      | c0618cb | 6        | Larry Scruff    |            | No issues, needs MemExport off.                                                           |
-| Call of Cthulhu DCotE    | ⚠️     | c0618cb | 5        | Larry Scruff    |            | Unstable FPS (15-30).                                                                     |
-| Castlevania CoD          | 🆗     | 969ebd7 | cfg7     | Marmatica       |            | Needs MemExport off. 60fps with some flickering.                                          |
-| CoD Finest Hour          | 🆗     | 969ebd7 | 1        | Echo            |            | Needs MemExport off. 60fps with some vertex explosions.                                   |
-| CoD 2 Big Red One        | ✅      | 1574493 | 7        | Echo            |            | 30fps, no issues.                                                                         |
-| Crash Bandicoot WoC      | ❌      | fb96381 | 7        | DanielCornflake |            | Black Screen. Only audio plays.                                                           |
-| Doom 3                   | ✅      | 969ebd7 | 3        | Echo            |            | 30fps, no issues.                                                                         |
-| ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            |            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
-| Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            |            | Needs MemExport off. 30fps with some vertex explosions.                                   |
-| MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    |            | Missing textures and low FPS (10-15).                                                     |
-| Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | qtfun           |            | Playthrough completed. Occasionally freezes for a moment. Visual effects differ from 360. |
-| Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    |            | Game freezes after new game video.                                                        |
-| OutRun 2                 | 🆗     |         | 6        | Marmatica       |            | Skybox flickers when looking at the sun.                                                  |
-| OutRun 2006 C2C          | 🆗     |         | 7        | Marmatica       |            | Skybox flickers when looking at the sun.                                                  |
-| RalliSport Challenge     | ✅      |         | 3        | heeltrick       |            | Needs occlusion_query="fake" to fix invisible car.                                        |
-| Rayman 3                 | ✅      | 1574493 | cfg7     | Echo            |            | No issues, 30fps.                                                                         |
-| Shadow The Hedgehog      | ✅      | 39aea99 | 1        | Echo            |            | No issues, upscaling 3x also works.                                                       |
-| Shenmue II               | ✅      | 1574493 | 6        | Echo            |            | No issues, 20-30fps in open world.                                                        |
-| Silent Hill 2            | ✅      | 1574493 | 6        | Marmatica       |            | Glitched flashlight (also happens on the 360).                                            |
-| Silent Hill 4            | 🆗     | 1574493 | 1_1      | Marmatica       |            | Cutscenes out of sync. Needs xefu1_1                                                      |
-| Star Wars Jedi Academy   | ✅      | 969ebd7 | 1        | DanielCornflake |            | Needs occlusion_query="fake" and MemExport on.                                            |
-| TOCA 3                   | 🆗     | c0618cb | 3        | DanielCornflake |            | Corrupted FMVs and some menus.                                                            |
-| Ty The Tasmanian Tiger   | ✅      | 39aea99 | 1        | Larry Scruff    |            | No issues, 30fps.                                                                         |
-| Yu-gi-oh! DoD            | ✅      | 39aea99 | 7        | Larry Scruff    |            | Mostly stable 30fps, some drops during attacks.                                           |
+| Game                     | Status | Build   | XeFu Ver | User            | Notes                                                                                     |
+| ------------------------ | ------ | ------- | -------- | --------------- | ----------------------------------------------------------------------------------------- |
+| 007 Nightfire            | 🆗     | 1574493 | 7        | Echo            | Some audio crackling. No issues, 60fps.                                                   |
+| Arx Fatalis              | ⚠️     | c0618cb | 7        | Larry Scruff    | Low FPS. Text missing on menus and character creator.                                     |
+| Battlefield 2 MC         | ⚠️     | 969ebd7 | 7/21c    | Echo            | Rendering issue when using scope. Crackling audio.                                        |
+| Baldur's Gate DA         | ✅      | 39aea99 | 7        | Echo            | 60fps with MemExport off, no issues.                                                      |
+| Black                    | ✅      | c0618cb | 3        | Larry Scruff    | No issues.                                                                                |
+| Beyond Good and Evil     | 🆗     | 969ebd7 | cfg7     | Echo            | Needs MemExport off. 60fps, some vertex explosions.                                       |
+| Buffy The Vampire Slayer | ❌      | c0618cb | 3        | Larry Scruff    | Videos lag before main menu. Crashes before 1st level.                                    |
+| Burnout                  | ✅      | 969ebd7 | 7        | Echo            | Stable 60fps, no issues.                                                                  |
+| Burnout 3                | ✅      | c0618cb | 6        | Larry Scruff    | No issues, needs MemExport off.                                                           |
+| Call of Cthulhu DCotE    | ⚠️     | c0618cb | 5        | Larry Scruff    | Unstable FPS (15-30).                                                                     |
+| Castlevania CoD          | 🆗     | 969ebd7 | cfg7     | Marmatica       | Needs MemExport off. 60fps with some flickering.                                          |
+| CoD Finest Hour          | 🆗     | 969ebd7 | 1        | Echo            | Needs MemExport off. 60fps with some vertex explosions.                                   |
+| CoD 2 Big Red One        | ✅      | 1574493 | 7        | Echo            | 30fps, no issues.                                                                         |
+| Crash Bandicoot WoC      | ❌      | fb96381 | 7        | DanielCornflake | Black Screen. Only audio plays.                                                           |
+| Doom 3                   | ✅      | 969ebd7 | 3        | Echo            | 30fps, no issues.                                                                         |
+| ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
+| Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            | Needs MemExport off. 30fps with some vertex explosions.                                   |
+| MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    | Missing textures and low FPS (10-15).                                                     |
+| Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | qtfun           | Playthrough completed. Occasionally freezes for a moment. Visual effects differ from 360. |
+| Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    | Game freezes after new game video.                                                        |
+| OutRun 2                 | 🆗     |         | 6        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
+| OutRun 2006 C2C          | 🆗     |         | 7        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
+| RalliSport Challenge     | ✅      |         | 3        | heeltrick       | Needs occlusion_query="fake" to fix invisible car.                                        |
+| Rayman 3                 | ✅      | 1574493 | cfg7     | Echo            | No issues, 30fps.                                                                         |
+| Shadow The Hedgehog      | ✅      | 39aea99 | 1        | Echo            | No issues, upscaling 3x also works.                                                       |
+| Shenmue II               | ✅      | 1574493 | 6        | Echo            | No issues, 20-30fps in open world.                                                        |
+| Silent Hill 2            | ✅      | 1574493 | 6        | Marmatica       | Glitched flashlight (also happens on the 360).                                            |
+| Silent Hill 4            | 🆗     | 1574493 | 1_1      | Marmatica       | Cutscenes out of sync. Needs xefu1_1                                                      |
+| Star Wars Jedi Academy   | ✅      | 969ebd7 | 1        | DanielCornflake | Needs occlusion_query="fake" and MemExport on.                                            |
+| TOCA 3                   | 🆗     | c0618cb | 3        | DanielCornflake | Corrupted FMVs and some menus.                                                            |
+| Ty The Tasmanian Tiger   | ✅      | 39aea99 | 1        | Larry Scruff    | No issues, 30fps.                                                                         |
+| Yu-gi-oh! DoD            | ✅      | 39aea99 | 7        | Larry Scruff    | Mostly stable 30fps, some drops during attacks.                                           |
 
 - Not playable titles with known XeFu issues: Brothers in Arms RtH30, Mafia
 
