@@ -15,7 +15,7 @@ When adding new information:
 | -------------------- | ------ | ------- | -------- | -------- | ---- | ---------- | ----------------------------------------------------------- |
 | 007 Nightfire        | 🆗 | 1574493 | 7        | Gameplay | Echo |            | Some audio crackling. No issues, 60fps.                     |
 | Battlefield 2 MC     | ⚠️ | 969ebd7 | 7/21c    | Gameplay | Echo |            | Rendering issue when using scope. Crackling audio.          |
-| Baldur's Gate DA     | ⚠️ | 969ebd7 | 7        | Gameplay | Echo |            | Doesn't save. 60fps with MemExport off.                     |
+| Baldur's Gate DA     | ✅ | 39aea99 | 7        | Gameplay | Echo |            | 60fps with MemExport off, no issues.                        |
 | Beyond Good and Evil | 🆗 | 969ebd7 | cfg7     | Gameplay | Echo |            | Needs MemExport off. 60fps, some vertex explosions.         |
 | Burnout              | ✅ | 969ebd7 | 7        | Gameplay | Echo |            | Stable 60fps, no issues.                                    |
 | Castlevania CoD      | 🆗 | 969ebd7 | cfg7     | Gameplay | Echo |            | Needs MemExport off. 60fps with some flickering.            |
