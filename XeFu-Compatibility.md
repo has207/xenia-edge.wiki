@@ -33,8 +33,8 @@ When adding new information:
 | MoH European Assault     | ⚠️     | fb96381 | 7        | Gameplay | Larry Scruff    |            | Missing textures and low FPS (10-15).                       |
 | Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | Playable | qtfun           |            | Full playthrough completed, no issues.                      |
 | Obscure                  | ❌      | fb96381 | 7        | Menus    | Larry Scruff    |            | Game freezes after new game video.                          |
-| OutRun 2                 | ⚠️     |         | 6        | Gameplay | Marmatica       |            | Skybox flickers when looking at the sun.                    |
-| OutRun 2006 C2C             | ⚠️      |         | 7        | Gameplay | Marmatica       |            | Skybox flickers when looking at the sun.                                                  |
+| OutRun 2                 | 🆗     |         | 6        | Gameplay | Marmatica       |            | Skybox flickers when looking at the sun.                    |
+| OutRun 2006 C2C             | 🆗      |         | 7        | Gameplay | Marmatica       |            | Skybox flickers when looking at the sun.                                                  |
 | RalliSport Challenge     | ✅      |         | 3        | Gameplay | heeltrick       |            | Needs occlusion_query="fake" to fix invisible car.          |
 | Rayman 3                 | ✅      | 1574493 | cfg7     | Gameplay | Echo            |            | No issues, 30fps.                                           |
 | Shenmue II               | ✅      | 1574493 | 6        | Gameplay | Echo            |            | No issues, 20-30fps in open world.                          |
