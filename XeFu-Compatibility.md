@@ -43,6 +43,7 @@ When adding new information:
 | Silent Hill 4            | 🆗     | 1574493 | 1_1      | Marmatica       |            | Cutscenes out of sync. Needs xefu1_1                                                      |
 | Star Wars Jedi Academy   | ✅      | 969ebd7 | 1        | DanielCornflake |            | Needs occlusion_query="fake" and MemExport on.                                            |
 | TOCA 3                   | 🆗     | c0618cb | 3        | DanielCornflake |            | Corrupted FMVs and some menus.                                                            |
+| Ty The Tasmanian Tiger   | ✅      | 39aea99 | 1        | Larry Scruff    |            | No issues, 30fps.                                                                         |
 | Yu-gi-oh! DoD            | ✅      | 39aea99 | 7        | Larry Scruff    |            | Mostly stable 30fps, some drops during attacks.                                           |
 
 - Not playable titles with known XeFu issues: Brothers in Arms RtH30, Mafia
