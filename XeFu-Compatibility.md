@@ -26,11 +26,11 @@ When adding new information:
 | Castlevania CoD          | 🆗     | 969ebd7 | cfg7     | Marmatica       | Needs MemExport off. 60fps with some flickering.                                          |
 | CoD Finest Hour          | 🆗     | 969ebd7 | 1        | Echo            | Needs MemExport off. 60fps with some vertex explosions.                                   |
 | CoD 2 Big Red One        | ✅      | 1574493 | 7        | Echo            | 30fps, no issues.                                                                         |
-| Crash Bandicoot WoC      | ❌      | fb96381 | 7        | DanielCornflake | Black Screen. Only audio plays.                                                           |
+| Crash Bandicoot WoC      | ❌      | fb96381 | 7        | Larry Scruff | Black Screen. Only audio plays.                                                           |
 | Doom 3                   | ✅      | 969ebd7 | 3        | Echo            | 30fps, no issues.                                                                         |
 | ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
 | Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            | Needs MemExport off. 30fps with some vertex explosions.                                   |
-| MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    | Missing textures and low FPS (10-15).                                                     |
+| MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    | Minimal audio crackling and low FPS (10-15).                                                     |
 | Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | qtfun           | Playthrough completed. Occasionally freezes for a moment. Visual effects differ from 360. |
 | Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    | Game freezes after new game video.                                                        |
 | OutRun 2                 | 🆗     |         | 6        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
@@ -61,3 +61,4 @@ cfg7: Use `xefu_launcher="config_loader_xefu7.xex"`
 
 ### Specs:
 - Echo: 9800X3D / 5070Ti / Win11
+- Larry Scruff: 5700x3d / 5070ti / Win11
