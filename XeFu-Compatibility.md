@@ -40,9 +40,10 @@ When adding new information:
 | Shadow The Hedgehog      | ✅      | 39aea99 | 1        | Echo            |            | No issues, upscaling 3x also works.                                                       |
 | Shenmue II               | ✅      | 1574493 | 6        | Echo            |            | No issues, 20-30fps in open world.                                                        |
 | Silent Hill 2            | ✅      | 1574493 | 6        | Marmatica       |            | Glitched flashlight (also happens on the 360).                                            |
+| Silent Hill 4            | 🆗     | 1574493 | 1_1      | Marmatica       |            | Cutscenes out of sync. Needs xefu1_1                                                      |
 | Star Wars Jedi Academy   | ✅      | 969ebd7 | 1        | DanielCornflake |            | Needs occlusion_query="fake" and MemExport on.                                            |
 | TOCA 3                   | 🆗     | c0618cb | 3        | DanielCornflake |            | Corrupted FMVs and some menus.                                                            |
-| Yu-gi-oh! DoD            | ❌      | 39aea99 | 7        | Larry Scruff    |            | Very bad performance (1-2fps).                                                            |
+| Yu-gi-oh! DoD            | ✅      | 39aea99 | 7        | Larry Scruff    |            | Mostly stable 30fps, some drops during attacks.                                           |
 
 - Not playable titles with known XeFu issues: Brothers in Arms RtH30, Mafia
 
