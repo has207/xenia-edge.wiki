@@ -52,5 +52,7 @@ When adding new information:
 
 ❌ - Doesn't reach gameplay.
 
+cfg7: Use `xefu_launcher="config_loader_xefu7.xex"`
+
 ### Specs:
 - Echo: 9800X3D / 5070Ti / Win11
