@@ -39,6 +39,7 @@ When adding new information:
 | Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    | Game freezes after new game video.                                                        |
 | OutRun 2                 | 🆗     |         | 6        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
 | OutRun 2006 C2C          | 🆗     |         | 7        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
+| Panzer Dragoon Orta                   | ✅      | 39aea99 | 7        | Satumariko | No issues.                                     |
 | RalliSport Challenge     | ✅      |         | 3        | heeltrick       | Needs occlusion_query="fake" to fix invisible car.                                        |
 | Rayman 3                 | ✅      | 1574493 | cfg7     | Echo            | No issues, 30fps.                                                                         |
 | Shadow The Hedgehog      | ✅      | 39aea99 | 1        | Echo            | No issues, upscaling 3x also works.                                                       |
