@@ -71,3 +71,4 @@ cfg7: Use `xefu_launcher="config_loader_xefu7.xex"`
 - Echo: 9800X3D / 5070Ti / Win11
 - Larry Scruff: 5700x3d / 5070ti / Win11
 - QtFun: 12400F / 4070 / Win10
+- Satumariko:14900KF / 5070ti / win11
