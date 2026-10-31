@@ -19,6 +19,7 @@ When adding new information:
 | Baldur's Gate DA         | ✅      | 39aea99 | 7        | Echo            | 60fps with MemExport off, no issues.                                                      |
 | Black                    | ✅      | c0618cb | 3        | Larry Scruff    | No issues.                                                                                |
 | Beyond Good and Evil     | 🆗     | 969ebd7 | cfg7     | Echo            | Needs MemExport off. 60fps, some vertex explosions.                                       |
+| Bloody Roar Extreme                   | ⚠️     | 39aea99 | 7        | Satumariko | With memexport_enable = false, the game becomes playable at an acceptable speed, but it still runs slower than on real hardware. There is also minor background flickering. |
 | Buffy The Vampire Slayer | ❌      | c0618cb | 3        | Larry Scruff    | Videos lag before main menu. Crashes before 1st level.                                    |
 | Burnout                  | ✅      | 969ebd7 | 7        | Echo            | Stable 60fps, no issues.                                                                  |
 | Burnout 3                | ✅      | c0618cb | 6        | Larry Scruff    | No issues, needs MemExport off.                                                           |
