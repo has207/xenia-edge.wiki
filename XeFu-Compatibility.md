@@ -35,6 +35,7 @@ When adding new information:
 | Doom 3                   | ✅      | 969ebd7 | 3        | Echo            | 30fps, no issues.                                                                         |
 | ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
 | Grabbed by the Ghoulies               | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
+| Guilty Gear Isuka | ⚠️     | 39aea99 | 7        | Satumariko |  playable with memexport_enable = false, but there is a graphical issue where 2D sprites flicker intermittently. |
 | Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            | Needs MemExport off. 30fps with some vertex explosions.                                   |
 | Jet Set Radio Future | 🆗     | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false.<br>There is minor flickering, but it is not noticeable enough to be distracting. |
 | KOF Maximum Impact Maniax | ❌      | 39aea99 | 7        | Satumariko | The game does not start. |
