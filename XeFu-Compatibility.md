@@ -28,6 +28,7 @@ When adding new information:
 | CoD Finest Hour          | 🆗     | 969ebd7 | 1        | Echo            | Needs MemExport off. 60fps with some vertex explosions.                                   |
 | CoD 2 Big Red One        | ✅      | 1574493 | 7        | Echo            | 30fps, no issues.                                                                         |
 | Crash Bandicoot WoC      | ❌      | fb96381 | 7        | Larry Scruff | Black Screen. Only audio plays.                                                           |
+| Crash Twinsanity      | ✅      | fb96381 | 1        | Larry Scruff | Playable. Solid 60fps. no dips. Requires memexport disabled to fix visual artifacts in the menu.                                                           |
 | Dead or Alive 1 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | The setting requires memexport_enable = false. |
 | Dead or Alive 2 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
 | Dead or Alive 3                       | ✅      | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false. |
