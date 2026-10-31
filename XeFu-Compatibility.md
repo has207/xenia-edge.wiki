@@ -27,6 +27,10 @@ When adding new information:
 | CoD Finest Hour          | 🆗     | 969ebd7 | 1        | Echo            | Needs MemExport off. 60fps with some vertex explosions.                                   |
 | CoD 2 Big Red One        | ✅      | 1574493 | 7        | Echo            | 30fps, no issues.                                                                         |
 | Crash Bandicoot WoC      | ❌      | fb96381 | 7        | Larry Scruff | Black Screen. Only audio plays.                                                           |
+| Dead or Alive 1 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | The setting requires memexport_enable = false. |
+| Dead or Alive 2 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
+| Dead or Alive 3                       | ✅      | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false. |
+| Dead or Alive Xtreme Beach Volleyball | 🆗     | 39aea99 | 7        | Satumariko | No issues.                                     |
 | Doom 3                   | ✅      | 969ebd7 | 3        | Echo            | 30fps, no issues.                                                                         |
 | ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
 | Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            | Needs MemExport off. 30fps with some vertex explosions.                                   |
