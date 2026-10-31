@@ -20,7 +20,7 @@ When adding new information:
 | Black                    | ✅      | c0618cb | 3        | Larry Scruff    | No issues.                                                                                |
 | Beyond Good and Evil     | 🆗     | 969ebd7 | cfg7     | Echo            | Needs MemExport off. 60fps, some vertex explosions.                                       |
 | Bloody Roar Extreme                   | 🆗     | 39aea99 | 7        | Satumariko | With memexport_enable = false, the game becomes playable at an acceptable speed, but it still runs slower than on real hardware. There is also minor background flickering. |
-| Buffy The Vampire Slayer | ❌      | c0618cb | 3        | Larry Scruff    | Videos lag before main menu. Crashes before 1st level.                                    |
+| Buffy The Vampire Slayer | ✅      | fcd29b8 | 3/7        | Larry Scruff    | Xefu 3 crashes at main menu. Xefu 7 is playable at 30fps, with minor dips to low 20s. Minor visual artifacts are present throughout the 1st level.                                  |
 | Burnout                  | ✅      | 969ebd7 | 7        | Echo            | Stable 60fps, no issues.                                                                  |
 | Burnout 3                | ✅      | c0618cb | 6        | Larry Scruff    | No issues, needs MemExport off.                                                           |
 | Call of Cthulhu DCotE    | ⚠️     | c0618cb | 5        | Larry Scruff    | Unstable FPS (15-30).                                                                     |
