@@ -36,6 +36,7 @@ When adding new information:
 | ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
 | Grabbed by the Ghoulies               | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
 | Halo 2                   | 🆗     | 969ebd7 | 1_1      | Echo            | Needs MemExport off. 30fps with some vertex explosions.                                   |
+| Jet Set Radio Future | 🆗     | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false.<br>There is minor flickering, but it is not noticeable enough to be distracting. |
 | MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    | Minimal audio crackling and low FPS (10-15).                                                     |
 | Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | QtFun           | Playthrough completed. Occasionally freezes for a moment. Visual effects differ from 360. |
 | Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    | Game freezes after new game video.                                                        |
