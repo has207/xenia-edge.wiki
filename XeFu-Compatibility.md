@@ -40,7 +40,7 @@ When adding new information:
 | Jet Set Radio Future | 🆗     | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false.<br>There is minor flickering, but it is not noticeable enough to be distracting. |
 | KOF Maximum Impact Maniax | ❌      | 39aea99 | 7        | Satumariko | The game does not start. |
 | MoH European Assault     | ⚠️     | fb96381 | 7/21c    | Larry Scruff    | Minimal audio crackling and low FPS (10-15).                                                     |
-| Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | QtFun           | Playthrough completed. Occasionally freezes for a moment. Visual effects differ from 360. |
+| Ninja Gaiden Black       | ✅      | 095d0d5 | 3        | QtFun           | Playthrough completed. Occasionally freezes for a moment.  |
 | Obscure                  | ❌      | fb96381 | 7        | Larry Scruff    | Game freezes after new game video.                                                        |
 | OutRun 2                 | 🆗     |         | 6        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
 | OutRun 2006 C2C          | 🆗     |         | 7        | Marmatica       | Skybox flickers when looking at the sun.                                                  |
