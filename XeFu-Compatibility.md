@@ -34,7 +34,7 @@ When adding new information:
 | Dead or Alive 1 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | The setting requires memexport_enable = false. |
 | Dead or Alive 2 Ultimate              | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
 | Dead or Alive 3                       | ✅      | 39aea99 | 7        | Satumariko | The setting requires memexport_enable = false. |
-| Dead or Alive Xtreme Beach Volleyball | 🆗     | 39aea99 | 7        | Satumariko | No issues.                                     |
+| Dead or Alive Xtreme Beach Volleyball | ✅   | 39aea99 | 2          | Satumariko | In XeFu7, cards cannot be selected during the Joker game in Poker.<br> Workaround: Select XeFu2 and play the game using that compatibility mode. |
 | Doom 3                   | ✅      | 969ebd7 | 3        | Echo            | 30fps, no issues.                                                                         |
 | ES3 Morrowind            | 🆗     | 1574493 | 7        | Echo            | Occasional corruption in inventory screen. 20-30fps mostly.                               |
 | Grabbed by the Ghoulies               | ✅      | 39aea99 | 3        | Satumariko | No issues.                                     |
