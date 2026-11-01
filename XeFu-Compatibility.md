@@ -2,6 +2,8 @@
 
 Always check the XeFu compatibility status on Xbox 360 [here](https://consolemods.org/wiki/Xbox_360:Original_Xbox_Games_Compatibility_List).
 
+✅ indicates that the title's compatibility status is equivalent to Xbox 360 XeFu compatibility. It does not necessarily mean that the game is fully functional or free of issues.
+
 To edit the list below, I recommend using [this](https://www.markdowntableeditor.com/).
 
 When adding new information:
