@@ -26,7 +26,6 @@ When adding new information:
 | Buffy The Vampire Slayer                         | ✅      | fcd29b8   | 3/7      | Larry Scruff         | Xefu 3 crashes at main menu. Xefu 7 is playable at 30fps, with minor dips to low 20s. Minor visual artifacts are present throughout the 1st level. |
 | Burnout                                          | ✅      | 969ebd7   | 7        | Echo                 | Stable 60fps, no issues.                                                                                                                           |
 | Burnout 2                                        | ✅      | fb96381   | 7        | Larry Scruff         | 4k60fps. no issues. Requires memexport disabled. 
-|
 | Burnout 3                                        | ✅      | c0618cb   | 6        | Larry Scruff         | No issues, needs MemExport off.                                                                                                                    |
 | Call of Cthulhu DCotE                            | ⚠️     | c0618cb   | 5        | Larry Scruff         | Unstable FPS (15-30).                                                                                                                              |
 | Castlevania CoD                                  | 🆗     | 969ebd7   | cfg7     | Marmatica            | Needs MemExport off. 60fps with some flickering.                                                                                                   |
@@ -35,12 +34,10 @@ When adding new information:
 | CoD 2 Big Red One                                | ✅      | 1574493   | 7        | Echo                 | 30fps, no issues.                                                                                                                                  |
 | Counter Strike                                   | ✅      | b65dd25   | 5        | Echo                 | No issues on default scaling. Loading screen looks frozen but works.  2x2 scaling breaks rendering.                                                |
 | Crash Bandicoot WoC                              | ❌      | fb96381   | 7        | Larry Scruff         | Black Screen. Only audio plays.                                                                                                                    |
-| Crash Twinsanity                                 | ✅      | fb96381   | 1        | Larry Scruff         | Playable. Solid 60fps. no dips. Requires memexport disabled to fix visual artifacts in the menu.     
-|                                              |
+| Crash Twinsanity                                 | ✅      | fb96381   | 1        | Larry Scruff         | Playable. Solid 60fps. no dips. Requires memexport disabled to fix visual artifacts in the menu.                                                   |
 | Darkwatch                                        | ❌      | fb96381   | 1        | Larry Scruff         | Doesn't Boot.
-|         
-| Dead or Alive 1 Ultimate                         | ✅      | 39aea99   | 3        | Satumariko           | The setting requires memexport_enable = false. 
-|                                                                                                    |
+         
+| Dead or Alive 1 Ultimate                         | ✅      | 39aea99   | 3        | Satumariko           | The setting requires memexport_enable = false.                                                                                                     |
 | Dead or Alive 2 Ultimate                         | ✅      | 39aea99   | 3        | Satumariko           | No issues.                                                                                                                                         |
 | Dead or Alive 3                                  | ✅      | 39aea99   | 7        | Satumariko           | The setting requires memexport_enable = false.                                                                                                     |
 | Dead or Alive Xtreme Beach Volleyball            | ✅      | 39aea99   | 2        | Satumariko           | In XeFu7, cards cannot be selected during the Joker game in Poker. Use XeFu2 to fix that.                                                          |
@@ -60,9 +57,8 @@ When adding new information:
 | Grand Theft Auto: San Andreas                    | ⚠️     | db0e09c15 | 1        | Riley541             | Low frame rate when near npcs and traffic                                                                                                          |
 | Guilty Gear Isuka                                | ⚠️     | 39aea99   | 7        | Satumariko           | playable with memexport_enable = false, but there is a graphical issue where 2D sprites flicker intermittently.  
 | Halo 2                                           | 🆗     | 969ebd7   | 1_1      | Echo                 | Needs MemExport off. 30fps with some vertex explosions.                                                                                               
-|                                  
-| Halo: Combat Evolved                             | 🆗     | fb96381   | 1      | Larry Scruff            | 4k30fps. low 20s fps during gun fights. requires memexport disabled.          
-|                                                                     |
+                                  
+| Halo: Combat Evolved                             | 🆗     | fb96381   | 1      | Larry Scruff            | 4k30fps. low 20s fps during gun fights. requires memexport disabled.                                                                               |
 | Jet Set Radio Future                             | 🆗     | 39aea99   | 7        | Satumariko           | The setting requires memexport_enable = false. There is minor flickering.                                                                          |
 | KOF Maximum Impact Maniax                        | ❌      | 39aea99   | 7        | Satumariko           | The game does not start.                                                                                                                           |
 | MoH European Assault                             | ⚠️     | fb96381   | 7/21c    | Larry Scruff         | Minimal audio crackling and low FPS (10-15).                                                                                                       |
@@ -70,9 +66,8 @@ When adding new information:
 | Ninja Gaiden Black                               | ✅      | 095d0d5   | 3        | QtFun                | Playthrough completed. Occasionally freezes for a moment.                                                                                          |
 | Obscure                                          | ❌      | fb96381   | 7        | Larry Scruff         | Game freezes after new game video.                                                                                                                 |
 | Otogi                                            | ⚠️     | fb96381   | 7        | Larry Scruff         | menu's only show minimal text. performance issues. minor visual glitches. memexport disabled improves performance                                  |
-|
-| Otogi 2                                          | ⚠️      | fb96381   | 7        | Larry Scruff         | menu's only show minimal text. performance issues. visual issues such as character rendering black. memexport disabled improves performance.
-                                                                                                                 |
+
+| Otogi 2                                          | ⚠️      | fb96381   | 7        | Larry Scruff         | menu's only show minimal text. performance issues. visual issues such as character rendering black. memexport disabled improves performance.                                                                                                                |
 | OutRun 2                                         | 🆗     |           | 6        | Marmatica            | Skybox flickers when looking at the sun.                                                                                                           |
 | OutRun 2006 C2C                                  | 🆗     |           | 7        | Marmatica            | Skybox flickers when looking at the sun.                                                                                                           |
 | Panzer Dragoon Orta                              | ✅      | 39aea99   | 7        | Satumariko           | No issues.                                                                                                                                         |
@@ -92,7 +87,7 @@ When adding new information:
 | The Simpsons: Hit & Run                          | ⚠️     | fb96381   | 1        | Larry Scruff         | Performance issues. average 20fps. should be 60fps. Needs memexport enabled to fix visual artifacts.                                               |
 | TOCA 3                                           | 🆗     | c0618cb   | 3        | DanielCornflake      | Corrupted FMVs and some menus.                                                                                                                     |
 | Ty The Tasmanian Tiger                           | ✅      | 39aea99   | 1        | Larry Scruff         | No issues, 30fps.                                                                                                                                  |
-| Yu-gi-oh! DoD                                    | ✅      | 39aea99   | 7        | Larry Scruff         | Mostly stable 30fps, some drops during attacks.                                                                                                    |
+| Yu-gi-oh! DoD                                    | ✅      | 39aea99   | 7        | Larry Scruff         | Mostly stable 30fps, some drops during attacks.                                                                                                                  |
 - Not playable titles with known XeFu issues: Brothers in Arms RtH30, Mafia, Metal Wolf Chaos
 
 ### Legend
