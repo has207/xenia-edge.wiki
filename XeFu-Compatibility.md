@@ -35,8 +35,7 @@ When adding new information:
 | Counter Strike                                   | ✅      | b65dd25   | 5        | Echo                 | No issues on default scaling. Loading screen looks frozen but works.  2x2 scaling breaks rendering.                                                |
 | Crash Bandicoot WoC                              | ❌      | fb96381   | 7        | Larry Scruff         | Black Screen. Only audio plays.                                                                                                                    |
 | Crash Twinsanity                                 | ✅      | fb96381   | 1        | Larry Scruff         | Playable. Solid 60fps. no dips. Requires memexport disabled to fix visual artifacts in the menu.                                                   |
-| Darkwatch                                        | ❌      | fb96381   | 1        | Larry Scruff         | Doesn't Boot.
-         
+| Darkwatch                                        | ❌      | fb96381   | 1        | Larry Scruff         | Doesn't Boot.         
 | Dead or Alive 1 Ultimate                         | ✅      | 39aea99   | 3        | Satumariko           | The setting requires memexport_enable = false.                                                                                                     |
 | Dead or Alive 2 Ultimate                         | ✅      | 39aea99   | 3        | Satumariko           | No issues.                                                                                                                                         |
 | Dead or Alive 3                                  | ✅      | 39aea99   | 7        | Satumariko           | The setting requires memexport_enable = false.                                                                                                     |
