@@ -8,7 +8,9 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 
 ### Table
 
-| Game          | User   | Known Issues                                                    |
-| ------------- | ------ | --------------------------------------------------------------- |
-| Spelunky      | Echo   | Text doesn't render properly                                    |
-| Rogue Warrior | Bobble | Main character model is broken. Lines going through the screen. |
+| Game                  | User   | GPU           | Known Issues                                                                  |
+| --------------------- | ------ | ------------- | ----------------------------------------------------------------------------- |
+| Alice Madness Returns | Bobble |               | Flickering background of certain levels                                       |
+| Amazing Spider-Man    | Bobble |               | Occlusion queries not fully working. Flickering backgrounds in opening level. |
+| Rogue Warrior         | Bobble |               | Main character model is broken. Lines going through the screen.               |
+| Spelunky              | Echo   | NVIDIA 5070Ti | Text doesn't render properly                                                  |
