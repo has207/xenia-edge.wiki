@@ -7,10 +7,9 @@ Instead of tracking those games here, this list is dedicated to tracking the gam
 To edit the list below, I recommend using [this](https://www.markdowntableeditor.com/).
 
 ### Table
-
-| Game                  | User   | GPU           | Known Issues                                                                  |
-| --------------------- | ------ | ------------- | ----------------------------------------------------------------------------- |
-| Alice Madness Returns | Bobble |               | Flickering background of certain levels                                       |
-| Amazing Spider-Man    | Bobble |               | Occlusion queries not fully working. Flickering backgrounds in opening level. |
-| Rogue Warrior         | Bobble |               | Main character model is broken. Lines going through the screen.               |
-| Spelunky              | Echo   | NVIDIA 5070Ti | Text doesn't render properly                                                  |
+| Game                  | User   | GPU    | Known Issues                                                                  |
+| --------------------- | ------ | ------ | ----------------------------------------------------------------------------- |
+| Alice Madness Returns | Bobble | 5070Ti | Flickering background of certain levels                                       |
+| Amazing Spider-Man    | Bobble | 5070Ti | Occlusion queries not fully working. Flickering backgrounds in opening level. |
+| Rogue Warrior         | Bobble | 5070Ti | Main character model is broken. Lines going through the screen.               |
+| Spelunky              | Echo   | 5070Ti | Text doesn't render properly                                                  |
