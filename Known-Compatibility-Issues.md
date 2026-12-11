@@ -15,6 +15,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Battlefield 2 Modern Combat | Echo   | 5070Ti | Flickering ground geometry.                                                            |
 | Dragon's Dogma              | heel   | 4070   | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
 | Infinite Undiscovery        | heel   | 4070   | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue           |
+| Medal of Honor              | Echo   | 5070Ti | Particle effects are corrupted. Fixed with FSI.                                        |
 | NHL 14                      | Echo   | 5070Ti | Softlock when creating player for live the life mode. Also happens in other NHL games. |
 | Otomedius X                 | heel   | 4070   | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
 | Rogue Warrior               | Bobble | 5070Ti | Main character model is broken. Lines going through the screen.                        |
