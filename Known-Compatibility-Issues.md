@@ -11,5 +11,8 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | --------------------- | ------ | ------ | ----------------------------------------------------------------------------- |
 | Alice Madness Returns | Bobble | 5070Ti | Flickering background of certain levels                                       |
 | Amazing Spider-Man    | Bobble | 5070Ti | Occlusion queries not fully working. Flickering backgrounds in opening level. |
+| Dragon's Dogma        | heel   | 4070   | Needs ```texture_point_snap``` to upscale 3x or higher |
+| Infinite Undiscovery  | heel   | 4070   | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue |
+| Otomedius X           | heel   | 4070   | Needs ```use_fast_dot_product``` to avoid level background shaking |
 | Rogue Warrior         | Bobble | 5070Ti | Main character model is broken. Lines going through the screen.               |
 | Spelunky              | Echo   | 5070Ti | Text doesn't render properly                                                  |
