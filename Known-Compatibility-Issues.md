@@ -13,9 +13,11 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Alice Madness Returns       | Bobble          | AMD Z1/Z2E | Flickering background of certain levels                                                |
 | Amazing Spider-Man          | Bobble          | AMD Z1/Z2E | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
 | Battlefield 2 Modern Combat | Echo            | 5070Ti     | Flickering ground geometry.                                                            |
+| Castleminer Z               | heel            | 4070       | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
 | Destroy All Humans          | DanielCornflake | AMD        | ATM doesn't show unless you set ```use_fast_dot_product```                             |
 | Dragon Age II               | Echo            | 5070Ti     | Flickering hair textures                                                               |
 | Dragon's Dogma              | heel            | 4070       | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
+| Dust: An Elysian Tale       | heel            | 4070       | Extremely slow disk reads on loading, poor perf in gameplay                            |
 | Elder Scrolls V Skyrim      | Echo            | 5070Ti     | Game hangs occasionally during gameplay.                                               |
 | Infinite Undiscovery        | heel            | 4070       | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue           |
 | ~~Medal of Honor~~          | ~~Echo~~        | ~~5070Ti~~ | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
