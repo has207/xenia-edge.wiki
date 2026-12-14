@@ -12,7 +12,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | --------------------------- | --------------- | ---------- | -------------------------------------------------------------------------------------- |
 | Alice Madness Returns       | Bobble          | AMD Z1/Z2E | Flickering background of certain levels                                                |
 | Amazing Spider-Man          | Bobble          | AMD Z1/Z2E | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
-| Battlefield 2 Modern Combat | Echo            | 5070Ti     | Flickering ground geometry.                                                            |
+| ~~Battlefield 2 Modern Combat~~ | ~~Echo~~    | ~~5070Ti~~ | ~~Flickering ground geometry.~~                                                        |
 | Castleminer Z               | heel            | 4070       | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
 | Destroy All Humans          | DanielCornflake | AMD        | ATM doesn't show unless you set ```use_fast_dot_product```                             |
 | Dragon Age II               | Echo            | 5070Ti     | Flickering hair textures                                                               |
