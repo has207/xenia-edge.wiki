@@ -26,3 +26,4 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Otomedius X                 | heel            | 4070       | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
 | Rogue Warrior               | Bobble          | AMD Z1/Z2E | Main character model is broken. Lines going through the screen.                        |
 | ~~Spelunky~~                | ~~Echo~~        | ~~5070Ti~~ | ~~Text doesn't render properly~~                                                       |
+| The Path of Go              | heel            | 4070       | Needs ```allow_avatar_initialization```
