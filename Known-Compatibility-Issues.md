@@ -14,9 +14,10 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Amazing Spider-Man              | Bobble          | AMD Z1/Z2E | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
 | ~~Battlefield 2 Modern Combat~~ | ~~Echo~~        | ~~5070Ti~~ | ~~Flickering ground geometry.~~                                                        |
 | Castleminer Z                   | heel            | 4070       | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
+| de Blob 2                       | DanielCornflake | AMD        | Line through the screen                                                                |
+| ~~Dead Rising~~                 | ~~Bobble~~      | ~~AMD Z1/Z2E~~ | ~~Sometimes appears black when first loading, unless using FSI~~                   |
 | Destroy All Humans              | DanielCornflake | AMD        | ATM doesn't show unless you set ```use_fast_dot_product```                             |
 | ~~Dragon Age II~~               | ~~Echo~~        | ~~5070Ti~~ | ~~Flickering hair textures~~                                                           |
-| de Blob 2                       | DanielCornflake | AMD        | Line through the screen                                                                |
 | Dragon's Dogma                  | heel            | 4070       | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
 | Dust: An Elysian Tale           | heel            | 4070       | Extremely slow disk reads on loading, poor perf in gameplay                            |
 | Elder Scrolls V Skyrim          | Echo            | 5070Ti     | Game hangs occasionally during gameplay.                                               |
