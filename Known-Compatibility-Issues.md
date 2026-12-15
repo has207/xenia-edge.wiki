@@ -23,6 +23,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Madden (most of them)           | Echo            | 5070Ti     | Jersey number corrupted on single digit player numbers                                 |
 | ~~Medal of Honor~~              | ~~Echo~~        | ~~5070Ti~~ | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
 | MGS Phantom Pain                | Echo            | 5070Ti     | Content install disc crashes on boot                                                   |
+| NHL 2K6                         | Echo            | 5070Ti     | Referee textures are broken on replay and close-ups                                    |
 | NHL 14                          | Echo            | 5070Ti     | Softlock when creating player for live the life mode. Also happens in other NHL games. |
 | Otomedius X                     | heel            | 4070       | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
 | Rogue Warrior                   | Bobble          | AMD Z1/Z2E | Vertical lines going through the screen.                                               |
