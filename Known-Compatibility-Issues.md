@@ -29,7 +29,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | ~~Medal of Honor~~              | ~~Echo~~        | ~~5070Ti~~ | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
 | MGS Phantom Pain                | Echo            | 5070Ti     | Content install disc crashes on boot                                                   |
 | MX vs ATV Alive                 | DanielCornflake | AMD        | Lines through the screen                                                               |
-| NBA 2K11 (and others?)          | heel            | 4070       | Upscaling causes weirdness on the court                                                |
+| ~~NBA 2K11 (and others?)~~      | ~~heel~~        | ~~4070~~   | ~~Upscaling causes weirdness on the court~~                                            |
 | NHL 2K6                         | Echo            | 5070Ti     | Referee textures are broken on replay and close-ups                                    |
 | NHL 14                          | Echo            | 5070Ti     | Softlock when creating player for live the life mode. Also happens in other NHL games. |
 | Otomedius X                     | heel            | 4070       | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
