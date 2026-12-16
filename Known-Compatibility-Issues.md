@@ -13,7 +13,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Alice Madness Returns           | Bobble          | AMD Z1/Z2E | Flickering background of certain levels                                                |
 | Amazing Spider-Man              | Bobble          | AMD Z1/Z2E | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
 | ~~Battlefield 2 Modern Combat~~ | ~~Echo~~        | ~~5070Ti~~ | ~~Flickering ground geometry.~~                                                        |
-| Brink                           | DanielCornflake | AMD        | Rendering issues unless using FSI                                                      |
+| Brink                           | DanielCornflake | AMD        | Rendering issues at bottom of the screen unless using FSI                                                      |
 | Castleminer Z                   | heel            | 4070       | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
 | Dark Souls                      | heel            | 4070       | Visible seams on start up logo screens when upscaling                                  |
 | de Blob 2                       | DanielCornflake | AMD        | Line through the screen                                                                |
