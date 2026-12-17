@@ -8,32 +8,32 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 
 ### Table
 
-| Game                            | User            | GPU        | Known Issues                                                                           |
-| ------------------------------- | --------------- | ---------- | -------------------------------------------------------------------------------------- |
-| Alice Madness Returns           | Bobble          | AMD Z1/Z2E | Flickering background of certain levels                                                |
-| Amazing Spider-Man              | Bobble          | AMD Z1/Z2E | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
-| ~~Battlefield 2 Modern Combat~~ | ~~Echo~~        | ~~5070Ti~~ | ~~Flickering ground geometry.~~                                                        |
-| ~~Brink~~                       | ~~DanielCornflake~~ | ~~AMD~~ | ~~Rendering issues at bottom of the screen unless using FSI~~                         |
-| Castleminer Z                   | heel            | 4070       | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
-| Dark Souls                      | heel            | 4070       | Visible seams on start up logo screens when upscaling                                  |
-| de Blob 2                       | DanielCornflake | AMD        | Line through the screen                                                                |
-| ~~Dead Rising~~                 | ~~Bobble~~      | ~~AMD Z1/Z2E~~ | ~~Sometimes appears black when first loading, unless using FSI~~                   |
-| ~~Deadly Premonition~~          | ~~heel~~        | ~~4070~~   | ~~Severe rendering issues partially fixed by ```value_convert_7e3_8888_reuse```~~
-| Destroy All Humans              | DanielCornflake | AMD        | ATM doesn't show unless you set ```use_fast_dot_product```                             |
-| ~~Dragon Age II~~               | ~~Echo~~        | ~~5070Ti~~ | ~~Flickering hair textures~~                                                           |
-| Dragon's Dogma                  | heel            | 4070       | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
-| Dust: An Elysian Tale           | heel            | 4070       | Extremely slow disk reads on loading, poor perf in gameplay                            |
-| Elder Scrolls V Skyrim          | Echo            | 5070Ti     | Game hangs occasionally during gameplay.                                               |
-| F1 2013                         | DanielCornflake | AMD        | Rendering issues on car body unless using FSI                                          |
-| Infinite Undiscovery            | heel            | 4070       | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue           |
-| Madden (most of them)           | Echo            | 5070Ti     | Jersey number corrupted on single digit player numbers                                 |
-| ~~Medal of Honor~~              | ~~Echo~~        | ~~5070Ti~~ | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
-| MGS Phantom Pain                | Echo            | 5070Ti     | Content install disc crashes on boot                                                   |
-| MX vs ATV Alive                 | DanielCornflake | AMD        | Lines through the screen                                                               |
-| ~~NBA 2K11 (and others?)~~      | ~~heel~~        | ~~4070~~   | ~~Upscaling causes weirdness on the court~~                                            |
-| NHL 2K6                         | Echo            | 5070Ti     | Referee textures are broken on replay and close-ups                                    |
-| NHL 14                          | Echo            | 5070Ti     | Softlock when creating player for live the life mode. Also happens in other NHL games. |
-| Otomedius X                     | heel            | 4070       | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
-| ~~Rogue Warrior~~               | ~~Bobble~~      | ~~AMD Z1/Z2E~~ | ~~Vertical lines going through the screen.~~                                       |
-| ~~Spelunky~~                    | ~~Echo~~        | ~~5070Ti~~ | ~~Text doesn't render properly~~                                                       |
-| The Path of Go                  | heel            | 4070       | Needs ```allow_avatar_initialization```                                                |
+| Game                            | User                | GPU            | Known Issues                                                                           |
+| ------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------- |
+| Alice Madness Returns           | Bobble              | AMD Z1/Z2E     | Flickering background of certain levels                                                |
+| Amazing Spider-Man              | Bobble              | AMD Z1/Z2E     | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
+| ~~Battlefield 2 Modern Combat~~ | ~~Echo~~            | ~~5070Ti~~     | ~~Flickering ground geometry.~~                                                        |
+| ~~Brink~~                       | ~~DanielCornflake~~ | ~~AMD~~        | ~~Rendering issues at bottom of the screen unless using FSI~~                          |
+| Castleminer Z                   | heel                | 4070           | Needs ```allow_avatar_initialization```, also takes ages to read files when loading    |
+| Dark Souls                      | heel                | 4070           | Visible seams on start up logo screens when upscaling                                  |
+| de Blob 2                       | DanielCornflake     | AMD            | Line through the screen                                                                |
+| ~~Dead Rising~~                 | ~~Bobble~~          | ~~AMD Z1/Z2E~~ | ~~Sometimes appears black when first loading, unless using FSI~~                       |
+| Deadly Premonition              | henayer             | 5070Ti         | Broken shadows                                                                         |
+| Destroy All Humans              | DanielCornflake     | AMD            | ATM doesn't show unless you set ```use_fast_dot_product```                             |
+| ~~Dragon Age II~~               | ~~Echo~~            | ~~5070Ti~~     | ~~Flickering hair textures~~                                                           |
+| Dragon's Dogma                  | heel                | 4070           | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
+| Dust: An Elysian Tale           | heel                | 4070           | Extremely slow disk reads on loading, poor perf in gameplay                            |
+| Elder Scrolls V Skyrim          | Echo                | 5070Ti         | Game hangs occasionally during gameplay.                                               |
+| F1 2013                         | DanielCornflake     | AMD            | Rendering issues on car body unless using FSI                                          |
+| Infinite Undiscovery            | heel                | 4070           | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue           |
+| Madden (most of them)           | Echo                | 5070Ti         | Jersey number corrupted on single digit player numbers                                 |
+| ~~Medal of Honor~~              | ~~Echo~~            | ~~5070Ti~~     | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
+| MGS Phantom Pain                | Echo                | 5070Ti         | Content install disc crashes on boot                                                   |
+| MX vs ATV Alive                 | DanielCornflake     | AMD            | Lines through the screen                                                               |
+| ~~NBA 2K11 (and others?)~~      | ~~heel~~            | ~~4070~~       | ~~Upscaling causes weirdness on the court~~                                            |
+| NHL 2K6                         | Echo                | 5070Ti         | Referee textures are broken on replay and close-ups                                    |
+| NHL 14                          | Echo                | 5070Ti         | Softlock when creating player for live the life mode. Also happens in other NHL games. |
+| Otomedius X                     | heel                | 4070           | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
+| ~~Rogue Warrior~~               | ~~Bobble~~          | ~~AMD Z1/Z2E~~ | ~~Vertical lines going through the screen.~~                                           |
+| ~~Spelunky~~                    | ~~Echo~~            | ~~5070Ti~~     | ~~Text doesn't render properly~~                                                       |
+| The Path of Go                  | heel                | 4070           | Needs ```allow_avatar_initialization```                                                |
