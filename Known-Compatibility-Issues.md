@@ -10,6 +10,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 
 | Game                            | User                | GPU            | Known Issues                                                                           |
 | ------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------- |
+| Ace Combat 6                    | heel                | 4070           | Cutscene audio desync                                              
 | Alice Madness Returns           | Bobble              | AMD Z1/Z2E     | Flickering background of certain levels                                                |
 | Amazing Spider-Man              | Bobble              | AMD Z1/Z2E     | Occlusion queries not fully working. Flickering backgrounds in opening level.          |
 | ~~Battlefield 2 Modern Combat~~ | ~~Echo~~            | ~~5070Ti~~     | ~~Flickering ground geometry.~~                                                        |
@@ -18,7 +19,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Dark Souls                      | heel                | 4070           | Visible seams on start up logo screens when upscaling                                  |
 | de Blob 2                       | DanielCornflake     | AMD            | Line through the screen                                                                |
 | ~~Dead Rising~~                 | ~~Bobble~~          | ~~AMD Z1/Z2E~~ | ~~Sometimes appears black when first loading, unless using FSI~~                       |
-| Deadly Premonition              | henayer             | 5070Ti         | Broken shadows                                                                         |
+| ~~Deadly Premonition~~          | ~~henayer~~         | ~~5070Ti~~     | ~~Broken shadows~~                                                                     |
 | Destroy All Humans              | DanielCornflake     | AMD            | ATM doesn't show unless you set ```use_fast_dot_product```                             |
 | ~~Dragon Age II~~               | ~~Echo~~            | ~~5070Ti~~     | ~~Flickering hair textures~~                                                           |
 | Dragon's Dogma                  | heel                | 4070           | Needs ```texture_point_snap``` to upscale 3x or higher                                 |
