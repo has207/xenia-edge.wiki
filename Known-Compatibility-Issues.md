@@ -29,6 +29,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Madden (most of them)           | Echo                | 5070Ti         | Jersey number corrupted on single digit player numbers                                 |
 | ~~Medal of Honor~~              | ~~Echo~~            | ~~5070Ti~~     | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
 | MGS Phantom Pain                | Echo                | 5070Ti         | Content install disc crashes on boot                                                   |
+| Murder Miners                   | DamareonC           | 4050           | Game takes a long time to get to main menu, and maps take a very long time to load     |
 | MX vs ATV Alive                 | DanielCornflake     | AMD            | Lines through the screen                                                               |
 | ~~NBA 2K11 (and others?)~~      | ~~heel~~            | ~~4070~~       | ~~Upscaling causes weirdness on the court~~                                            |
 | NHL 2K6                         | Echo                | 5070Ti         | Referee textures are broken on replay and close-ups                                    |
@@ -37,3 +38,4 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | ~~Rogue Warrior~~               | ~~Bobble~~          | ~~AMD Z1/Z2E~~ | ~~Vertical lines going through the screen.~~                                           |
 | ~~Spelunky~~                    | ~~Echo~~            | ~~5070Ti~~     | ~~Text doesn't render properly~~                                                       |
 | The Path of Go                  | heel                | 4070           | Needs ```allow_avatar_initialization```                                                |
+| Total Miner: Forge              | DamareonC           | 4050           | Worlds take a long time to load, and in-game framerate is extremely low                |
