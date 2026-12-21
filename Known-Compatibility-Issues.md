@@ -36,5 +36,6 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Otomedius X                     | heel                | 4070           | Needs ```use_fast_dot_product``` to avoid level background shaking                     |
 | ~~Rogue Warrior~~               | ~~Bobble~~          | ~~AMD Z1/Z2E~~ | ~~Vertical lines going through the screen.~~                                           |
 | ~~Spelunky~~                    | ~~Echo~~            | ~~5070Ti~~     | ~~Text doesn't render properly~~                                                       |
+| TDU2                    | heel            | 4070     | Character select cutscene vertex madness                                              |
 | The Path of Go                  | heel                | 4070           | Needs ```allow_avatar_initialization```                                                |
 | Total Miner: Forge              | DamareonC           | 4050           | Worlds take a long time to load, and in-game framerate is extremely low                |
