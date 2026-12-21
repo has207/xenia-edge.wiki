@@ -27,7 +27,7 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | Infinite Undiscovery            | heel                | 4070           | Needs ```use_fast_dot_product``` to get past the soft lock orb placing issue           |
 | Madden (most of them)           | Echo                | 5070Ti         | Jersey number corrupted on single digit player numbers                                 |
 | ~~Medal of Honor~~              | ~~Echo~~            | ~~5070Ti~~     | ~~Particle effects are corrupted. Fixed with FSI.~~                                    |
-| MGS Phantom Pain                | Echo                | 5070Ti         | Content install disc crashes on boot                                                   |
+| ~~MGS Phantom Pain~~            | ~~Echo~~            | ~~5070Ti~~     | ~~Content install disc crashes on boot~~                                                   |
 | Murder Miners                   | DamareonC           | 4050           | Game takes a long time to get to main menu, and maps take a very long time to load     |
 | MX vs ATV Alive                 | DanielCornflake     | AMD            | Lines through the screen                                                               |
 | ~~NBA 2K11 (and others?)~~      | ~~heel~~            | ~~4070~~       | ~~Upscaling causes weirdness on the court~~                                            |
