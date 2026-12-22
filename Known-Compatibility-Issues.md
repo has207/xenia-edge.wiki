@@ -41,3 +41,4 @@ To edit the list below, I recommend using [this](https://www.markdowntableeditor
 | TDU2                    | heel            | 4070     | Character select cutscene vertex madness                                              |
 | The Path of Go                  | heel                | 4070           | Needs ```allow_avatar_initialization```                                                |
 | Total Miner: Forge              | DamareonC           | 4050           | Worlds take a long time to load, and in-game framerate is extremely low                |
+| Virtua Tennis 4              | DanielCornflake        | AMD           | Severe rendering issues in menu and gameplay unless ```alu_round_toward_zero = false```            |
